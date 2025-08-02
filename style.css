@@ -1,0 +1,412 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: white;
+  color: black;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header {
+  padding: 20px 0;
+  border-bottom: 1px solid lightgray;
+  background-color: white;
+}
+
+.logo {
+  font-size: 1.8rem;
+  color: darkslateblue;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: darkslateblue;
+  font-weight: 500;
+}
+
+.menu-btn {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+  margin-left: 20px;
+  color: darkslateblue;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 1rem;
+  flex-wrap: wrap;
+  background-color: white;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: darkslateblue;
+}
+
+.hero-text p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  line-height: 1.6;
+  color: dimgray;
+}
+
+.hero-text button {
+  background-color: dodgerblue;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+.hero-text button:hover {
+  background-color: royalblue;
+}
+
+.hero-image img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: white;
+    position: absolute;
+    right: 10px;
+    top: 70px;
+    width: 200px;
+    box-shadow: 0 0 10px gray;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text {
+    margin-bottom: 30px;
+  }
+}
+.services {
+  padding: 80px 20px;
+  background-color: whitesmoke;
+  text-align: center;
+}
+
+.services-intro h2 {
+  font-size: 2rem;
+  color:royalblue;
+  margin-bottom: 10px;
+}
+
+.services-intro p {
+  color: black;
+  font-size: 1rem;
+  max-width: 600px;
+  margin: 0 auto 50px auto;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.service-card {
+  background-color: white;
+  border-radius: 10px;
+  padding: 30px 20px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.1);
+}
+
+.service-card img {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+.service-card h3 {
+  color: darkslateblue;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: dimgray;
+  font-size: 0.95rem;
+}
+.why-choose-us {
+  padding: 80px 20px;
+}
+
+.why-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.why-image img {
+  max-width: 500px;
+  width: 100%;
+}
+
+.why-text {
+  max-width: 500px;
+}
+
+.why-text h2 {
+  font-size: 2rem;
+  color: darkslateblue;
+  margin-bottom: 20px;
+}
+
+.why-text p {
+  color: dimgray;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.why-text button {
+  padding: 12px 24px;
+  background-color: white;
+  color: dodgerblue;
+  border: 2px solid dodgerblue;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.why-text button:hover {
+  background-color: dodgerblue;
+  color: white;
+}
+.download-app {
+  padding: 80px 20px;
+}
+
+.download-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.download-text {
+  max-width: 500px;
+}
+
+.download-text h2 {
+  font-size: 2rem;
+  color: darkslateblue;
+  margin-bottom: 20px;
+}
+
+.download-text p {
+  color: dimgray;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.download-text button {
+  padding: 12px 24px;
+  background-color: white;
+  color: dodgerblue;
+  border: 2px solid dodgerblue;
+  border-radius: 20px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-text button:hover {
+  background-color: dodgerblue;
+  color: white;
+}
+
+.download-image img {
+  max-width: 500px;
+  width: 100%;
+}
+
+.testimonial {
+  padding: 80px 20px;
+  background: linear-gradient(to right, dodgerblue, royalblue);
+  color: white;
+}
+
+.testimonial-card {
+  max-width: 1000px;
+  margin: auto;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 20px;
+}
+
+.testimonial-card h2 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.testimonial-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.testimonial-content img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.testimonial-text {
+  max-width: 500px;
+  text-align: left;
+}
+
+.testimonial-text h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.role {
+  font-size: 0.9rem;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.quote {
+  font-style: italic;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.footer {
+  background-color: midnightblue;
+  color: white;
+  padding: 60px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 40px;
+}
+
+.footer-brand {
+  flex: 1 1 300px;
+}
+
+.footer-brand h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: white;
+}
+
+.footer-brand p {
+  font-size: 0.95rem;
+  color: lightgray;
+  line-height: 1.6;
+}
+
+.copyright {
+  margin-top: 20px;
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 50px;
+}
+
+.footer-links div h4 {
+  margin-bottom: 15px;
+  color: lightblue;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  text-decoration: none;
+  color: lightgray;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: white;
+}
+
